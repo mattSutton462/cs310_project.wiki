@@ -1,0 +1,1 @@
+Added basic HTML, started working on CSS, added a temporary logo for sake of testing.
