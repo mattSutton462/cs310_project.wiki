@@ -1,0 +1,1 @@
+Cameron and Matt have created an API to interact with the database. Cameron has fully implemented the database using SQLite and added a new table, which will be used to store characters. Events page will be up when API is fully implemented, and will add about page very soon.
