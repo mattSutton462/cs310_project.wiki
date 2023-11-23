@@ -1,0 +1,1 @@
+Website has been finished for the most part by Cameron and Matt. Adding a bit more on the about page and editing the stylesheet and/or general appearance a little bit. Will be ready for deployment on Monday.
